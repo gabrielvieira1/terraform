@@ -1,0 +1,4 @@
+aws_region   = "us-east-1"
+project_name = "vaga-sec-test"
+db_username  = "appuser"
+db_password  = "change-me"
